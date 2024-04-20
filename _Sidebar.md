@@ -15,7 +15,7 @@
 
 ## <span style="color: #9B59B6;">&#x1F50D;</span> Advanced Topics
 - [Plugin Development](https://github.com/NickanatorYT/jamarcus_admin/wiki/Plugins)
-- [Security Policy](https://github.com/MochaTheDev/jamarcus_admin/security/policy)
+- [Security Policy](./Security-Policy)
 
 ---
 
