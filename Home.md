@@ -18,7 +18,7 @@ Get started with JamarcusAdmin by exploring our comprehensive documentation. Cli
 JamarcusAdmin is designed with security in mind. Visit the following sections for information on security policies, vulnerability reporting, and where to get support:
 
 - [Security Policy](https://github.com/MochaTheDev/jamarcus_admin/security/policy): Understand how we handle security and what you should do if you find a vulnerability.
-- [Reporting Issues](./Reporting-Issues): Learn how to report bugs and other issues.
+    - **Reporting Issues** ^^: Learn how to report bugs and other issues.
 - [Support](./Support): Get support through our Discord channel or GitHub repository.
 
 ---
