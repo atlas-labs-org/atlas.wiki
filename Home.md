@@ -23,15 +23,6 @@ JamarcusAdmin is designed with security in mind. Visit the following sections fo
 
 ---
 
-## <span style="color: #4B0082;">&#x1F3A8;</span> Contributing
-We welcome contributions to the JamarcusAdmin project. If you'd like to contribute, please refer to the following sections:
-
-- [Contributing Guidelines](./Contributing-Guidelines): Find out how to contribute to the project.
-- [Code of Conduct](./Code-of-Conduct): Review our code of conduct to ensure a welcoming and inclusive environment.
-- [Pull Request Process](./Pull-Request-Process): Learn how to submit pull requests and get involved.
-
----
-
 ## <span style="color: #DAA520;">&#x1F4DA;</span> Additional Resources
 Explore more resources related to JamarcusAdmin and Roblox development:
 
