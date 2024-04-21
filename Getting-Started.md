@@ -1,6 +1,6 @@
-# <span style="color: #4CAF50;">&#x1F3C3;</span> Getting Started with JamarcusAdmin
+# <span style="color: #4CAF50;">&#x1F3C3;</span> Getting Started with Atlas
 
-Welcome to JamarcusAdmin, a game administration system for Roblox. This guide provides an overview of the installation methods, setup steps, and support resources to help you start using JamarcusAdmin quickly and efficiently.
+Welcome to Atlas Admin, a game administration system for Roblox. This guide provides an overview of the installation methods, setup steps, and support resources to help you start using Atlas Admin quickly and efficiently.
 
 ---
 
