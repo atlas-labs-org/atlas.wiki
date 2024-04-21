@@ -1,6 +1,6 @@
-# <span style="color: #3498DB;">&#x2699;</span> JamarcusAdmin Commands Guide
+# <span style="color: #3498DB;">&#x2699;</span> Atlas Commands Guide
 
-Welcome to the JamarcusAdmin Commands Guide. This page lists all the commands you can use in the JamarcusAdmin system. Each command is prefixed by a character (default is `:`). Here's a list of available commands along with their descriptions and usage examples.
+Welcome to the Atlas Commands Guide. This page lists all the commands you can use in the Atlas system. Each command is prefixed by a character (default is `:`). Here's a list of available commands along with their descriptions and usage examples.
 
 ---
 
