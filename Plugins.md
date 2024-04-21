@@ -1,12 +1,12 @@
-# <span style="color: #9B59B6;">&#x1F50E;</span> Plugins Guide for JamarcusAdmin
+# <span style="color: #9B59B6;">&#x1F50E;</span> Plugins Guide for Atlas
 
-Welcome to the JamarcusAdmin Plugins Guide. This page explains how to create, install, and manage plugins for JamarcusAdmin, including a sample plugin script to help you get started.
+Welcome to the Atlas Plugins Guide. This page explains how to create, install, and manage plugins for Atlas, including a sample plugin script to help you get started.
 
 ---
 
 ## <span style="color: #F39C12;">&#x1F527;</span> What Are Plugins?
 
-Plugins are custom scripts that allow you to extend the functionality of JamarcusAdmin. They work as custom commands, letting you add unique behavior or features to your Roblox game administration system.
+Plugins are custom scripts that allow you to extend the functionality of Atlas. They work as custom commands, letting you add unique behavior or features to your Roblox game administration system.
 
 ---
 
@@ -15,7 +15,7 @@ Plugins are custom scripts that allow you to extend the functionality of Jamarcu
 To create a new plugin, follow these steps:
 
 1. **Create a ModuleScript**
-   - In Roblox Studio, create a new ModuleScript inside the "Plugins" folder of JamarcusAdmin.
+   - In Roblox Studio, create a new ModuleScript inside the "Plugins" folder of Atlas.
 
 2. **Define the Command**
    - In the ModuleScript, set the "command" field to the desired command name. This will be the name used to trigger the plugin in-game.
@@ -60,8 +60,8 @@ This example defines a plugin that kills a player when the command is executed. 
 
 ## <span style="color: #3498DB;">&#x1F4C5;</span> Managing Plugins
 
-To install a new plugin, place the ModuleScript into the "Plugins" folder. To remove a plugin, simply delete the corresponding ModuleScript. Ensure that the "plugins_enabled" setting in the JamarcusAdmin configuration is set to `true` for plugins to work.
+To install a new plugin, place the ModuleScript into the "Plugins" folder. To remove a plugin, simply delete the corresponding ModuleScript. Ensure that the "plugins_enabled" setting in the Atlas configuration is set to `true` for plugins to work.
 
 ---
 
-That's it for the Plugins Guide. If you have any questions or need further assistance with creating plugins, visit our [Support Page](https://github.com/NickanatorYT/jamarcus_admin/wiki/Support) or join our [Discord Server](https://discord.gg/yhTNzJre76) for additional help.
+That's it for the Plugins Guide. If you have any questions or need further assistance with creating plugins, visit our [Support Page](https://github.com/MochaTheDev/atlas/wiki/Support) or join our [Discord Server](https://discord.gg/yhTNzJre76) for additional help.
