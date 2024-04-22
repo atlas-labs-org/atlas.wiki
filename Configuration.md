@@ -4,46 +4,42 @@ This guide will help you configure the Atlas Admin system after installation. Fo
 
 ---
 
-## 1. Setup Instructions
+1. **Placement**
+   - Place the Atlas_Loader into the Workspace.
 
-### Step 1: Placement
-To begin setting up Atlas Admin, place the following folders in their respective locations within Roblox Studio:
+2. **Additional Tasks**
+  - Read the README script, as well as customizing settings under Atlas_Loader.
 
-- **ReplicatedStorage**: Place the `atlas_RepStg` folder here.
-- **ServerScriptService**: Place the `atlas_SrvScrptSrv` folder here.
-- **StarterGui**: Place the `atlas_StarterGui` folder here.
-
-### Step 2: Additional Actions
-After placing the folders, perform the following tasks:
-
-- **Delete the "AdminPart" Object**: This is a temporary object used during setup.
-- **Remove the "READ_ME" Script**: This script is no longer needed after setup.
-
-### Important Note
-- **Do Not Edit the Core**: Avoid editing `atlas_SrvScrptSrv -> atlas_CORE`. This file contains the core code for the system, and any changes can lead to system failure, requiring reinstallation and reconfiguration. Edit at your own risk.
+3. **Notes**
+   - **Do Not Edit** `Atlas_Loader => Loader_f => loader`!!
 
 ---
 
-## 2. Configuration Settings
-The Atlas system can be customized by modifying the `Settings (ModuleScript)` file located in `ReplicatedStorage -> atlas_RepStg`. Here are the key configuration options:
+## <span style="color: #F39C12;">&#x1F4DD;</span> Settings Overview
 
-- **Prefix**: This determines the command prefix. The default is `:`. Change this if you prefer a different command prefix.
-- **Datastore**: This is a unique identifier for data storage, including logs, bans, etc. Set this to a random value to avoid conflicts.
-- **Server_Message_Header**: Change this text if you want a different header for server messages. Default is "Server Message: Testing 123".
-- **Debug**: Set to `false` for normal operation. If set to `true`, it allows bypassing admin/override verification checks.
-- **Fun Commands**: Enable or disable commands like `:sit`, `:jump`, etc.
-- **Plugins Enabled**: Set to `true` if you want to enable custom plugins.
-- **Auto Update**: Keep this set to `true` to ensure the system stays up to date with the latest version.
-- **Component Verification**: When set to `true`, the system will automatically fix broken components and replace them with correct ones.
-- **Banned Users**: A list of hard-banned users. To unban a user, remove them from this list.
-- **Whitelist**: Users in this list are allowed when whitelist mode is enabled.
-- **Override**: Users with override permissions who can run high-level commands like `:reboot`.
-- **Admins**: Hard-coded admins. Temporary admins can be added with the `:admin user` command.
+Here's a quick explanation of the key settings you can configure:
+
+- **prefix**: Sets the command prefix. Default is ":".
+- **datastore**: Set this to a random string for system logging, bans, etc.
+- **Server_Message_Header**: Change this to customize the server message header.
+- **debug**: Keep this `false` to prevent bypassing admin/override verification checks.
+- **fun_commands**: Enable fun commands like `:sit`, `:jump`, etc.
+- **plugins_enabled**: Set to `true` to enable custom plugins (see Plugins section).
+- **developer_metrics**: Sends us, the developers, metrics regarding the system and helps us track unique games the system's used in.
+- **component_verification**: Helps delete broken components and source the correct ones.
+- **banned_users**: Hard-banned users cannot be unbanned unless removed from this script.
+- **whitelist**: When enabled, players in this list are allowed access.
+- **Override**: Users in this section can run special commands and are immune to certain restrictions.
+- **Admins**: Hard-coded admins. Any other user (added with `:admin user`) is a temporary admin.
 
 ---
 
-## 3. Plugins
-To add your own plugins to Atlas, refer to the `example_plugin` ModuleScript file. It provides detailed instructions for creating and adding custom plugins.
+## <span style="color: #9B59B6;">&#x1F50E;</span> Plugins
+
+To add your own plugins, refer to the `example_plugin` ModuleScript file for setup instructions.
+
+- **Requirements**
+  - Plugins must have a maximum of two arguments. They can have a minimum of zero arguments.
 
 ---
 
