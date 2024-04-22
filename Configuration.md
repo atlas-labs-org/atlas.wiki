@@ -26,6 +26,9 @@ Here's a quick explanation of the key settings you can configure:
 - **fun_commands**: Enable fun commands like `:sit`, `:jump`, etc.
 - **plugins_enabled**: Set to `true` to enable custom plugins (see Plugins section).
 - **developer_metrics**: Sends us, the developers, metrics regarding the system and helps us track unique games the system's used in.
+
+> *Questions regarding what metrics we track? Join our Discord [here](https://discord.gg/yhTNzJre76)
+
 - **component_verification**: Helps delete broken components and source the correct ones.
 - **banned_users**: Hard-banned users cannot be unbanned unless removed from this script.
 - **whitelist**: When enabled, players in this list are allowed access.
