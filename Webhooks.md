@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Discord no longer accepts/allows Roblox POST requests.** If you wish to use a webhook, you must use a proxy such as [lewisakura](https://webhook.lewisakura.moe).
 >
-> This site follows Discord and Roblox ToS by enforcing it's own ratelimits.
+> *The above site follows Discord and Roblox ToS by enforcing it's own ratelimits.*
 
 ---
 
