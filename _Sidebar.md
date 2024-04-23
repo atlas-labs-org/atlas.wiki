@@ -16,6 +16,7 @@
 ## <span style="color: #9B59B6;">&#x1F50D;</span> Advanced Topics
 - [Plugin Development](https://github.com/MochaTheDev/atlas/wiki/Plugins)
 - [Security Policy](./Security-Policy)
+- [Webhook Guide](https://github.com/MochaTheDev/atlas/wiki/Webhooks)
 
 ---
 
