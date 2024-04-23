@@ -14,4 +14,10 @@ The easiest way to install Atlas Admin is through the Roblox asset store. Follow
 3. Open Roblox Studio and find the Atlas Admin asset in your inventory.
 4. Drag and drop the asset into your Roblox game.
 
+### Option 2: GitHub
+You can install the loader file from GitHub [here](https://github.com/MochaTheDev/atlas/releases/latest)
+
+1. Import file to your workspace
+2. Configure Settings.
+
 ---
