@@ -7,13 +7,14 @@
 
 ---
 
-> ***If your loader is missing it, download the plugin [here](https://github.com/MochaTheDev/atlas/blob/source_code/webhook_example.lua)***
-
 ## Instructions
 1. Download the file linked above *(unless you have a `webhook_example` file already)*
 2. Insert file into game
 3. Move to `Atlas_Loader` -> `Plugins`
 4. Put your webhook into the slot for it and you're set!
+
+> [!TIP]
+> ***If your loader is missing it, download the plugin [here](https://github.com/MochaTheDev/atlas/blob/source_code/webhook_example.lua)***
 
 ## Notes
 - Ensure webhook ModuleScript name includes the word "webhook," such as "discord_webhook" or simply "webhook".
