@@ -22,6 +22,10 @@ Atlas Admin is designed with security in mind. Visit the following sections for 
 - [Support](./Support): Get support through our Discord channel or GitHub repository.
 
 ---
+## Plugin Information
+- [Discord Webhook Information](https://github.com/MochaTheDev/atlas/wiki/Webhooks)
+- [Plugin Setup + Installation](https://github.com/MochaTheDev/atlas/wiki/Plugins)
+---
 
 ## <span style="color: #DAA520;">&#x1F4DA;</span> Additional Resources
 Explore more resources related to Atlas Admin and Roblox development:
