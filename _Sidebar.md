@@ -7,6 +7,8 @@
 - [Installation Guide](https://github.com/MochaTheDev/atlas/wiki/Getting-Started)
 - [Configuration Guide](https://github.com/MochaTheDev/atlas/wiki/Configuration)
 
+- [Group Ranks](https://github.com/MochaTheDev/atlas/wiki/Groups)
+
 ## <span style="color: #F39C12;">&#x1F527;</span> Command Reference
 - [Command List](https://github.com/MochaTheDev/atlas/wiki/Commands)
 
