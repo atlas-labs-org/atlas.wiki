@@ -18,4 +18,4 @@
 ## Notes
 - Ensure webhook ModuleScript name includes the word "webhook," such as "discord_webhook" or simply "webhook".
 - Change name from `webhook_example`, it will not run otherwise.
-- **Make sure you have plugins enabled in settings! *(see [configuration](https://github.com/MochaTheDev/atlas/wiki/Configuration))*
+- **Make sure you have plugins enabled in settings! *(see [configuration](https://github.com/MochaTheDev/atlas/wiki/Configuration))***
