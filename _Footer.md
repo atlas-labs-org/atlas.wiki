@@ -1,0 +1,1 @@
+> **SEE [CONFIGURATION](https://github.com/MochaTheDev/atlas/wiki/Configuration) FOR SETUP**
