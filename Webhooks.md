@@ -7,7 +7,7 @@
 
 ---
 
-> *If your loader is missing it, download the plugin [here](https://github.com/MochaTheDev/atlas/blob/source_code/webhook_example.lua)*
+> ***If your loader is missing it, download the plugin [here](https://github.com/MochaTheDev/atlas/blob/source_code/webhook_example.lua)***
 
 ## Instructions
 1. Download the file linked above *(unless you have a `webhook_example` file already)*
