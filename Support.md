@@ -4,9 +4,17 @@ Welcome to the Atlas Support page. This guide provides information on how to get
 
 ---
 
-## 1. Discord Support Server
+## 1. Email Us
 
-The fastest way to get support for Atlas is to join our Discord server. Here, you can ask questions, report issues, and interact with other users and developers. We have dedicated channels for:
+The fastest way to get support is to shoot us an email.
+
+Send your email to `contact@atlaslabs.cc` or click [here](mailto:contact@atlaslabs.cc)
+
+Set the subject line to 'Support' and we'll get back to you as soon as possible.
+
+## 2. Discord Support Server
+
+The second fastest way to get support for Atlas is to join our Discord server. Here, you can ask questions, report issues, and interact with other users and developers. We have dedicated channels for:
 
 - **General Questions**: For asking about basic usage and troubleshooting.
 - **Bug Reports**: To report any bugs or unexpected behavior.
@@ -18,7 +26,7 @@ To join our Discord server, click the following link: [Atlas Discord Support](ht
 
 ---
 
-## 2. GitHub Repository
+## 3. GitHub Repository
 
 Another way to get support is through our GitHub repository. You can create issues to report bugs, request features, or ask for help with more complex problems. GitHub is ideal for:
 
@@ -31,7 +39,7 @@ To visit our GitHub repository, click here: [Atlas GitHub Repository](https://gi
 
 ---
 
-## 3. Additional Resources
+## 4. Additional Resources
 
 In addition to Discord and GitHub, you can find helpful resources and information on our project wiki. The wiki includes guides, FAQs, and other documentation to help you get started with Atlas .
 
